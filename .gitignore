@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.env
+candidate_profile.json
+*.log
+.pytest_cache/
+.mypy_cache/
